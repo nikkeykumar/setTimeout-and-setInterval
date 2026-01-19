@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Document</title>
+  </head>
+  <body class="bg-gray-100">
+    <div class="flex justify-center items-center h-screen flex-col gap-5">
+      <div class="bg-white px-5 py-7 rounded shadow-md flex flex-col gap-5">
+        <h1 class="text-center text-xl font-medium text-gray-800">
+          Download song
+        </h1>
+        <div>
+          <div id="progress" class="w-80 bg-gray-300 h-5 rounded-full">
+            <div id="bar" class="bg-green-600 h-full rounded-full w-0"></div>
+          </div>
+          <div class="flex justify-end">
+            <h5 id="prcent" class="text-gray-800 font-medium">0%</h5>
+          </div>
+          <div class="flex justify-between mt-4">
+            <h3 class="text-gray-800 font-medium">Song.mp3</h3>
+            <button
+              class="bg-green-600 text-white rounded font-medium px-5 py-2 text-xs active:scale-95 hover:bg-green-700 transition duration-300"
+            >
+              Download File
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="Script.js"></script>
+  </body>
+</html>
